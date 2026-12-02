@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Professional work samples by Erick Omondi: MEAL, humanitarian programme support, accountability, executive assistance, virtual assistance, coordination and data analytics.">
+  <meta name="theme-color" content="#102638">
+  <title>Professional Work Samples | Erick Omondi</title>
+  <style>
+    :root{--navy:#102638;--navy2:#18384a;--teal:#267b78;--teal2:#dff0ed;--gold:#c49a5a;--paper:#f5f7f8;--white:#fff;--ink:#203342;--muted:#617383;--line:#dce5e9;--soft:#edf3f4;--shadow:0 14px 38px rgba(16,38,56,.08);--radius:16px;--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:Inter,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);line-height:1.68}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(92%,var(--max));margin:auto}
+    .topbar{position:sticky;top:0;z-index:10;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .nav{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:22px}
+    .brand strong{display:block;color:var(--navy);font-size:1.12rem;letter-spacing:.01em}
+    .brand span{display:block;color:var(--muted);font-size:.72rem;letter-spacing:.11em;text-transform:uppercase}
+    .links{display:flex;gap:20px;flex-wrap:wrap;font-size:.88rem;font-weight:650;color:#42596a}
+    .links a:hover{color:var(--teal)}
+    .hero{background:linear-gradient(120deg,#0c1e2d 0%,#173d4c 68%,#1d5c5c 100%);color:#fff;padding:88px 0 82px}
+    .hero-grid{display:grid;grid-template-columns:1.3fr .7fr;gap:48px;align-items:center}
+    .eyebrow{font-size:.76rem;letter-spacing:.16em;text-transform:uppercase;font-weight:800;color:#9fd0c9;margin-bottom:15px}
+    h1{font-size:clamp(2.5rem,5vw,4.35rem);line-height:1.08;letter-spacing:-.045em;margin-bottom:22px}
+    .hero p{max-width:740px;color:#d9e6e9;font-size:1.08rem}
+    .hero .sub{font-size:.94rem;margin-top:18px;color:#bdd4d7}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:8px;font-weight:750;font-size:.9rem;border:1px solid transparent}
+    .btn.primary{background:#fff;color:var(--navy)}
+    .btn.outline{border-color:rgba(255,255,255,.45);color:#fff}
+    .hero-panel{padding:25px;border:1px solid rgba(255,255,255,.2);border-radius:var(--radius);background:rgba(255,255,255,.07)}
+    .hero-panel h2{font-size:1.05rem;margin-bottom:14px}
+    .hero-panel ul{padding-left:20px;color:#d5e4e5;font-size:.92rem}
+    .hero-panel li{margin:9px 0}
+    .proof{background:#fff;border-bottom:1px solid var(--line)}
+    .proof-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;padding:24px 0}
+    .proof-item{padding:9px 15px;border-left:3px solid var(--teal)}
+    .proof-item strong{display:block;color:var(--navy);font-size:1.55rem;line-height:1.25}
+    .proof-item span{color:var(--muted);font-size:.82rem}
+    section{padding:76px 0}
+    .section-head{max-width:800px;margin-bottom:34px}
+    .kicker{font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--teal);margin-bottom:10px}
+    h2.section-title{font-size:clamp(1.85rem,3.3vw,2.65rem);line-height:1.18;color:var(--navy);letter-spacing:-.025em;margin-bottom:14px}
+    .section-head p{color:var(--muted);font-size:1.02rem}
+    .notice{padding:17px 20px;border-left:4px solid var(--gold);background:#fff9ef;color:#66543b;border-radius:8px;margin:22px 0 30px;font-size:.91rem}
+    .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+    .card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px;box-shadow:var(--shadow)}
+    .card .num{font-size:.72rem;font-weight:850;letter-spacing:.12em;color:var(--teal);text-transform:uppercase}
+    .card h3{font-size:1.12rem;color:var(--navy);line-height:1.35;margin:10px 0}
+    .card p{font-size:.91rem;color:var(--muted);margin:9px 0}
+    .card ul{padding-left:18px;color:#455c6b;font-size:.88rem;margin-top:12px}
+    .card li{margin:5px 0}
+    .pill{display:inline-block;padding:5px 9px;border-radius:999px;background:var(--teal2);color:#28625f;font-size:.72rem;font-weight:800;margin:8px 5px 0 0}
+    .experience{background:#fff}
+    .experience .card{box-shadow:none}
+    .role{color:var(--teal);font-weight:750;font-size:.82rem}
+    .date{color:#7b8994;font-size:.8rem;margin:3px 0 10px}
+    .sample{background:var(--soft)}
+    .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;margin:22px 0 30px}
+    table{width:100%;border-collapse:collapse;min-width:680px;font-size:.84rem}
+    th{background:var(--navy);color:#fff;text-align:left;font-weight:750;padding:12px 14px}
+    td{padding:12px 14px;border-top:1px solid var(--line);color:#405565;vertical-align:top}
+    tr:nth-child(even) td{background:#f8fafb}
+    .small-note{font-size:.78rem;color:#71818d;margin-top:9px}
+    .split{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+    .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:25px}
+    .panel h3{color:var(--navy);margin-bottom:12px}
+    .panel p,.panel li{color:var(--muted);font-size:.91rem}
+    .panel ul{padding-left:19px;margin-top:10px}
+    .panel li{margin:7px 0}
+    .signature{background:var(--navy);color:#fff}
+    .signature h2.section-title{color:#fff}
+    .signature .section-head p{color:#c7d8df}
+    .signature .card{background:#19384a;border-color:rgba(255,255,255,.15);box-shadow:none}
+    .signature .card h3{color:#fff}
+    .signature .card p,.signature .card li{color:#c8d8df}
+    .signature .num{color:#9fd0c9}
+    .download{background:#fff}
+    .download-list{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+    .download-item{display:flex;justify-content:space-between;align-items:center;gap:15px;background:#fff;border:1px solid var(--line);padding:17px 19px;border-radius:10px}
+    .download-item strong{display:block;color:var(--navy);font-size:.94rem}
+    .download-item span{display:block;color:var(--muted);font-size:.79rem}
+    .download-item a{color:var(--teal);font-weight:800;font-size:.84rem;white-space:nowrap}
+    .process{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .step{padding:20px;background:#fff;border:1px solid var(--line);border-radius:12px}
+    .step strong{display:block;color:var(--teal);font-size:.75rem;letter-spacing:.1em;margin-bottom:8px}
+    .step h3{font-size:1rem;color:var(--navy);margin-bottom:7px}
+    .step p{font-size:.86rem;color:var(--muted)}
+    .contact{background:#e7f0f0}
+    .contact-box{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:32px;background:#fff;border:1px solid var(--line);border-radius:var(--radius)}
+    .contact-box h2{color:var(--navy);font-size:1.65rem;margin-bottom:8px}
+    .contact-box p{color:var(--muted);max-width:650px;font-size:.94rem}
+    .contact-box .btn{background:var(--teal);color:#fff;white-space:nowrap}
+    footer{background:#0b1b28;color:#c0d0d8;padding:26px 0;font-size:.82rem}
+    footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.proof-grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:650px){.nav{padding:15px 0;align-items:flex-start;flex-direction:column}.links{gap:12px}.hero{padding:64px 0}.grid,.split,.download-list{grid-template-columns:1fr}.proof-grid{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}section{padding:58px 0}.contact-box{align-items:flex-start;flex-direction:column}}
+  </style>
+</head>
+<body>
+<header class="topbar">
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><strong>Erick Omondi</strong><span>MEAL · Programme Operations · Executive Support</span></a>
+    <nav class="links" aria-label="Work sample navigation">
+      <a href="index.html">Home</a>
+      <a href="#meal">MEAL</a>
+      <a href="#executive">Executive Support</a>
+      <a href="#signature">Signature Work</a>
+      <a href="#downloads">Templates</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Professional Portfolio · Selected Work Samples</div>
+        <h1>Evidence that improves programmes. Support that keeps leaders moving.</h1>
+        <p>I bring together Monitoring, Evaluation, Accountability and Learning (MEAL), humanitarian and education programme support, executive assistance and practical data analytics. I help teams organise information, monitor commitments, listen to communities, report results and turn evidence into action.</p>
+        <p class="sub">A practical portfolio for MEAL, Programme Assistant, Project Coordinator, Executive Assistant and Virtual Assistant opportunities.</p>
+        <div class="actions">
+          <a class="btn primary" href="#meal">Explore MEAL Samples</a>
+          <a class="btn outline" href="#executive">Explore Executive Support</a>
+        </div>
+      </div>
+      <aside class="hero-panel">
+        <h2>What this portfolio demonstrates</h2>
+        <ul>
+          <li>Monitoring systems, indicator tracking and programme reporting</li>
+          <li>Digital data collection, data quality assurance and analysis</li>
+          <li>Community feedback, accountability and learning workflows</li>
+          <li>Calendar, inbox, meeting, travel and executive-office coordination</li>
+          <li>Reliable action tracking, stakeholder follow-up and documentation</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <div class="proof">
+    <div class="wrap proof-grid">
+      <div class="proof-item"><strong>~925</strong><span>Field interviews across Kakuma and Dadaab</span></div>
+      <div class="proof-item"><strong>2</strong><span>Humanitarian field locations: Kakuma and Dadaab</span></div>
+      <div class="proof-item"><strong>3</strong><span>Organisations with executive-support experience</span></div>
+      <div class="proof-item"><strong>MEAL</strong><span>Master's degree in progress, University of Nairobi</span></div>
+    </div>
+  </div>
+
+  <section class="experience" id="experience">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Professional Experience</div>
+        <h2 class="section-title">Experience behind the samples</h2>
+        <p>The examples below are grounded in the work areas documented in my CV. Employer information and sensitive programme details are kept confidential.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="num">MEAL & Education Monitoring</div>
+          <h3>Mizizi Elimu Afrika</h3>
+          <div class="role">Executive Assistant and Field Education Monitor</div>
+          <div class="date">December 2024 – November 2026</div>
+          <p>Supported programme oversight through Power BI dashboards, KoboToolbox and ODK monitoring tools, indicator tracking, data quality checks, baseline/midline/endline reporting, post-distribution monitoring and partner follow-up.</p>
+          <span class="pill">Power BI</span><span class="pill">KoboToolbox</span><span class="pill">ODK</span><span class="pill">Reporting</span>
+        </article>
+        <article class="card">
+          <div class="num">Humanitarian Research</div>
+          <h3>Médecins Sans Frontières</h3>
+          <div class="role">Field Researcher and Data Collection Officer</div>
+          <div class="date">August 2023 – June 2024</div>
+          <p>Conducted approximately 500 structured interviews in Dadaab and 425 in Kakuma, alongside key informant interviews and focus group discussions. Supported data cleaning, Stata analysis and camp-level findings reports.</p>
+          <span class="pill">Field research</span><span class="pill">Stata</span><span class="pill">KII / FGD</span>
+        </article>
+        <article class="card">
+          <div class="num">Executive Office Support</div>
+          <h3>Galactica Agency</h3>
+          <div class="role">Executive Assistant to the CEO</div>
+          <div class="date">July 2021 – July 2023</div>
+          <p>Supported executive administration, records and reporting. Revamped an expense-reporting process and introduced a follow-up system to improve accuracy and response tracking.</p>
+          <span class="pill">Executive support</span><span class="pill">Expenses</span><span class="pill">Follow-up systems</span>
+        </article>
+        <article class="card">
+          <div class="num">Executive Office Support</div>
+          <h3>Prime Care Medical Group</h3>
+          <div class="role">Executive Assistant to the Managing Director</div>
+          <div class="date">October 2019 – June 2021</div>
+          <p>Prepared management documentation and reports in a healthcare setting, with careful handling of sensitive information and executive correspondence.</p>
+          <span class="pill">Confidential records</span><span class="pill">Management reports</span>
+        </article>
+        <article class="card">
+          <div class="num">Data & Operations</div>
+          <h3>Spiro – Electric Vehicle Department</h3>
+          <div class="role">FLP Assembler</div>
+          <div class="date">June 2024 – November 2024</div>
+          <p>Worked with clean-energy customer and PAYGO information, supporting organised records, data quality checks and reporting on customer and usage trends.</p>
+          <span class="pill">Clean energy</span><span class="pill">PAYGO data</span>
+        </article>
+        <article class="card">
+          <div class="num">Learning & Training Design</div>
+          <h3>Skill Cat</h3>
+          <div class="role">Curriculum Designer</div>
+          <div class="date">May 2018 – September 2019</div>
+          <p>Designed learning content with subject experts, set learning objectives and considered how learner engagement and results could be assessed.</p>
+          <span class="pill">Learning design</span><span class="pill">Training objectives</span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="sample" id="meal">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Portfolio Pillar 01</div>
+        <h2 class="section-title">Monitoring, Evaluation, Accountability & Learning</h2>
+        <p>Practical MEAL support from indicator design and field data collection through data quality assurance, analysis, reporting, community accountability and learning.</p>
+      </div>
+      <div class="notice"><strong>How to read these examples:</strong> The formats and workflows are illustrative portfolio demonstrations. Any figures, organisations, records and scenarios shown in sample tables are fictional and are not presented as actual programme results.</div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="num">MEAL 01 · Results-Based Management</div>
+          <h3>Results Framework & Indicator Tracking</h3>
+          <p><strong>Scenario:</strong> A programme manager needs a clear view of progress against output and outcome targets across several implementation locations.</p>
+          <ul><li>Results chain linking activities, outputs, outcomes and indicators</li><li>Indicator reference sheets with definitions, units, disaggregation and data sources</li><li>Baseline, target, actual, variance and progress-to-target tracking</li><li>Named data owners, reporting frequency and corrective-action fields</li></ul>
+          <p><strong>Deliverable:</strong> A results framework and monthly indicator performance tracker with early-warning flags.</p>
+        </article>
+        <article class="card">
+          <div class="num">MEAL 02 · Digital Data Collection</div>
+          <h3>KoboToolbox & ODK Form Design</h3>
+          <p><strong>Scenario:</strong> Field teams need a mobile questionnaire that captures consistent information, works offline and reduces avoidable data-entry errors.</p>
+          <ul><li>Questionnaire structure aligned to indicators and learning questions</li><li>Required fields, skip logic, constraints and relevance conditions</li><li>Unique identifiers and repeat groups where appropriate</li><li>Consent language, enumerator instructions and field-testing checklist</li></ul>
+          <p><strong>Deliverable:</strong> A tested digital form, data dictionary and enumerator quick-reference guide.</p>
+        </article>
+        <article class="card">
+          <div class="num">MEAL 03 · Data Quality Assurance</div>
+          <h3>Data Quality Assessment & Cleaning Log</h3>
+          <p><strong>Scenario:</strong> A partner submits a monitoring dataset with missing fields, duplicate records and inconsistent dates.</p>
+          <ul><li>Completeness, uniqueness, validity, consistency and timeliness checks</li><li>Duplicate and outlier identification</li><li>Source verification and correction tracking</li><li>Issue owner, resolution, evidence and sign-off fields</li></ul>
+          <p><strong>Deliverable:</strong> A data-quality assessment summary, cleaning log and recommendations for preventing repeat errors.</p>
+        </article>
+        <article class="card">
+          <div class="num">MEAL 04 · Monitoring & Evaluation</div>
+          <h3>Baseline, Midline, Endline & PDM Reporting</h3>
+          <p><strong>Scenario:</strong> A programme needs to understand what changed, for whom, where and why after an intervention.</p>
+          <ul><li>Survey tools and fieldwork preparation checklist</li><li>Quantitative summaries and qualitative theme analysis</li><li>Comparison against baseline and targets, with limitations clearly stated</li><li>Findings, conclusions and practical recommendations</li></ul>
+          <p><strong>Deliverable:</strong> A concise monitoring or evaluation report with charts, disaggregation and an action-oriented recommendations matrix.</p>
+        </article>
+        <article class="card">
+          <div class="num">MEAL 05 · Accountability to Affected People</div>
+          <h3>Community Feedback & Complaints Mechanism</h3>
+          <p><strong>Scenario:</strong> Communities need safe, accessible ways to ask questions, provide feedback or raise concerns, and the programme needs to show that issues are acted upon.</p>
+          <ul><li>Feedback channels and accessible communication options</li><li>Classification, prioritisation and referral pathways</li><li>Confidentiality controls and restricted handling of sensitive cases</li><li>Response deadlines, closure checks and feedback-to-community loop</li></ul>
+          <p><strong>Deliverable:</strong> A feedback register, escalation workflow, trend summary and closure dashboard.</p>
+        </article>
+        <article class="card">
+          <div class="num">MEAL 06 · Data Analysis & Visualisation</div>
+          <h3>Disaggregated Analysis & Power BI Dashboard</h3>
+          <p><strong>Scenario:</strong> Leadership needs to see programme performance beyond a single overall percentage.</p>
+          <ul><li>Analysis by sex, age, disability and location where data permits</li><li>Power Query preparation, data modelling and DAX measures</li><li>Trend, target, variance and exception views</li><li>Plain-language interpretation for non-technical users</li></ul>
+          <p><strong>Deliverable:</strong> A refreshable dashboard and management brief that explain what changed and what needs attention.</p>
+        </article>
+        <article class="card">
+          <div class="num">MEAL 07 · Evaluation Quality</div>
+          <h3>Evaluation TOR & Evaluation Matrix</h3>
+          <p><strong>Scenario:</strong> An organisation is commissioning an external evaluation and needs a clear scope and quality expectations.</p>
+          <ul><li>Evaluation purpose, scope, users and key questions</li><li>Methods and evidence sources mapped to each question</li><li>OECD-DAC criteria where relevant: relevance, coherence, effectiveness, efficiency, impact and sustainability</li><li>Deliverables, timeline, ethics and quality-review criteria</li></ul>
+          <p><strong>Deliverable:</strong> A Terms of Reference, evaluation matrix and consultant-output review checklist.</p>
+        </article>
+        <article class="card">
+          <div class="num">MEAL 08 · Learning & Adaptation</div>
+          <h3>Learning Brief & After-Action Review</h3>
+          <p><strong>Scenario:</strong> A quarterly review reveals that implementation is on track in some locations but delayed in others.</p>
+          <ul><li>What was expected, what happened and why</li><li>Evidence triangulated from monitoring, feedback and field discussions</li><li>Lessons, adaptations and responsible owners</li><li>Follow-up at the next review to test whether actions worked</li></ul>
+          <p><strong>Deliverable:</strong> A two-page learning brief and an action log that connects lessons to programme decisions.</p>
+        </article>
+        <article class="card">
+          <div class="num">MEAL 09 · Partner Capacity Strengthening</div>
+          <h3>Partner Data Review & Coaching Plan</h3>
+          <p><strong>Scenario:</strong> Implementing partners submit reports with inconsistent indicator definitions and incomplete supporting evidence.</p>
+          <ul><li>Partner reporting review checklist and feedback notes</li><li>Practical coaching plan for data collectors and focal persons</li><li>Tool orientation and standard operating procedures</li><li>Post-training check and follow-up support</li></ul>
+          <p><strong>Deliverable:</strong> A partner capacity-strengthening plan with training records and improvement actions.</p>
+        </article>
+      </div>
+
+      <h3 style="color:#102638;margin:36px 0 8px">Illustrative indicator tracker</h3>
+      <p style="color:#617383;font-size:.9rem">The figures below are fictional examples showing how progress, variance and action can be presented to programme leadership.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Indicator</th><th>Target</th><th>Current</th><th>Progress</th><th>Status</th><th>Management response</th></tr></thead>
+          <tbody>
+            <tr><td>Households completing programme orientation</td><td>1,200</td><td>840</td><td>70%</td><td>Needs attention</td><td>Review delivery pace in two locations</td></tr>
+            <tr><td>Households reporting continued use at follow-up</td><td>900</td><td>585</td><td>65%</td><td>Needs attention</td><td>Investigate barriers through follow-up interviews</td></tr>
+            <tr><td>Routine feedback cases closed within agreed timeframe</td><td>90%</td><td>82%</td><td>91% of target</td><td>Monitor</td><td>Check pending cases and referral bottlenecks</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small-note">Illustrative values only. Progress percentages and statuses are examples, not results from an actual project.</p>
+
+      <h3 style="color:#102638;margin:34px 0 8px">Illustrative community feedback workflow</h3>
+      <div class="split">
+        <div class="panel">
+          <h3>From feedback to resolution</h3>
+          <ul><li>Receive feedback through approved channels.</li><li>Record only the minimum information required.</li><li>Classify the issue and assess urgency.</li><li>Refer sensitive matters through approved safeguarding or protection pathways.</li><li>Assign an authorised owner and response deadline.</li><li>Confirm closure and analyse trends without exposing personal details.</li></ul>
+        </div>
+        <div class="panel">
+          <h3>Safeguards built into the process</h3>
+          <ul><li>Informed consent and clear explanation of purpose.</li><li>Restricted access to sensitive records.</li><li>No personal identifiers in public dashboards.</li><li>Escalation based on approved organisational protocols.</li><li>Do-no-harm practice and secure record retention.</li></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="executive">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Portfolio Pillar 02</div>
+        <h2 class="section-title">Executive & Virtual Assistance</h2>
+        <p>Practical executive-office support that protects leadership time, improves communication, keeps commitments visible and ensures that important tasks move from discussion to completion.</p>
+      </div>
+      <div class="notice"><strong>Demonstration note:</strong> These are realistic sample workflows designed to show how I would organise and deliver the work. They do not imply that every sample was completed for a named employer or client.</div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="num">EA 01 · Calendar & Time Management</div>
+          <h3>Executive Calendar Management</h3>
+          <p><strong>Example:</strong> A director has overlapping internal meetings, partner calls, deadlines and travel commitments.</p>
+          <ul><li>Schedule meetings and coordinate availability across time zones</li><li>Prioritise urgent and strategic commitments</li><li>Protect preparation, travel and focus time</li><li>Attach agendas, links, locations and briefing notes</li><li>Flag conflicts early and propose alternatives</li></ul>
+          <p><strong>Work sample:</strong> A weekly calendar overview with priority labels, preparation requirements and decision deadlines.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 02 · Inbox & Correspondence</div>
+          <h3>Email Triage & Communication Management</h3>
+          <p><strong>Example:</strong> An executive returns from travel to a crowded inbox containing requests, approvals, invitations and routine updates.</p>
+          <ul><li>Sort messages by urgency, importance and sensitivity</li><li>Identify items requiring executive decisions</li><li>Draft clear, professional replies for review</li><li>Track promised responses and follow-up dates</li><li>Escalate sensitive or high-risk correspondence</li></ul>
+          <p><strong>Work sample:</strong> An inbox triage register and a daily priority digest.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 03 · Meeting Management</div>
+          <h3>Agenda, Briefing Pack, Minutes & Action Log</h3>
+          <p><strong>Example:</strong> A leadership meeting needs to end with clear decisions, accountable owners and deadlines.</p>
+          <ul><li>Prepare agenda and pre-reading pack</li><li>Confirm attendance, venue or meeting link</li><li>Capture decisions, risks and unresolved issues</li><li>Issue concise minutes and action points</li><li>Follow up before deadlines and escalate overdue items</li></ul>
+          <p><strong>Work sample:</strong> A meeting pack, decision log and action tracker.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 04 · Travel & Logistics</div>
+          <h3>Business Travel Coordination</h3>
+          <p><strong>Example:</strong> A senior manager is travelling for a two-day partner engagement.</p>
+          <ul><li>Prepare itinerary and transport schedule</li><li>Coordinate accommodation and meeting logistics</li><li>Organise required travel documents and contact details</li><li>Prepare contingency arrangements and emergency contacts</li><li>Track receipts and post-travel expense submission</li></ul>
+          <p><strong>Work sample:</strong> A travel brief with itinerary, confirmation checklist, contacts and contingency notes.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 05 · Finance Administration</div>
+          <h3>Expense Tracking & Reconciliation</h3>
+          <p><strong>Example:</strong> A small organisation needs to reduce missing receipts, inconsistent expense entries and delayed approvals.</p>
+          <ul><li>Maintain an expense register and supporting-document checklist</li><li>Check dates, categories, amounts and approval status</li><li>Flag missing receipts, duplicates and unusual entries</li><li>Prepare a monthly summary for review</li><li>Follow up on outstanding claims and approvals</li></ul>
+          <p><strong>Work sample:</strong> An expense tracker, exception log and monthly reconciliation summary. This aligns with the expense-reporting improvement work documented at Galactica Agency.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 06 · Project Coordination</div>
+          <h3>Task, Milestone & Risk Tracking</h3>
+          <p><strong>Example:</strong> An executive is overseeing several workstreams and needs visibility of progress without chasing every person individually.</p>
+          <ul><li>Break deliverables into owners, milestones and due dates</li><li>Track status, dependencies and blockers</li><li>Maintain risk and decision logs</li><li>Send reminders and concise status summaries</li><li>Escalate overdue or blocked actions with options</li></ul>
+          <p><strong>Work sample:</strong> A weekly project tracker with RAG status, next steps and escalation notes.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 07 · Stakeholder Relations</div>
+          <h3>Stakeholder & Contact Management</h3>
+          <p><strong>Example:</strong> A programme lead needs to maintain consistent communication with donors, partners, suppliers and internal teams.</p>
+          <ul><li>Maintain a structured contact directory</li><li>Record organisation, role, relationship owner and last contact</li><li>Track commitments and next follow-up</li><li>Prepare meeting histories and briefing notes</li><li>Keep access and personal information appropriately controlled</li></ul>
+          <p><strong>Work sample:</strong> A stakeholder register and follow-up calendar.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 08 · Events & Training</div>
+          <h3>Event, Workshop & Training Coordination</h3>
+          <p><strong>Example:</strong> A team is preparing a stakeholder workshop with in-person and remote participants.</p>
+          <ul><li>Prepare workback schedule, budget and logistics checklist</li><li>Coordinate invitations, registration and attendance</li><li>Prepare venue or virtual meeting arrangements</li><li>Develop run-of-show, materials and speaker reminders</li><li>Collect feedback and circulate action points</li></ul>
+          <p><strong>Work sample:</strong> An event plan, participant tracker, run sheet and post-event report.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 09 · Document Control</div>
+          <h3>Records, Filing & Standard Operating Procedures</h3>
+          <p><strong>Example:</strong> A growing team has difficulty locating the latest approved document and tracking confidential records.</p>
+          <ul><li>Design logical folder structures and naming conventions</li><li>Maintain version, owner, approval and review-date fields</li><li>Separate confidential and general-access material</li><li>Maintain registers for contracts, policies and key documents</li><li>Prepare simple SOPs and handover notes</li></ul>
+          <p><strong>Work sample:</strong> A document register, folder map and document-control SOP.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 10 · Research & Briefing</div>
+          <h3>Executive Research & Decision Briefs</h3>
+          <p><strong>Example:</strong> A CEO needs a concise briefing before a meeting with a prospective partner.</p>
+          <ul><li>Research the organisation and relevant context</li><li>Summarise objectives, opportunities and potential risks</li><li>Prepare questions and suggested talking points</li><li>Identify decisions or information needed from the executive</li><li>Present sources and uncertainties clearly</li></ul>
+          <p><strong>Work sample:</strong> A one-page briefing note with background, key points, questions and recommended next steps.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 11 · Presentations & Reporting</div>
+          <h3>Management Reports & Presentation Support</h3>
+          <p><strong>Example:</strong> A director needs a clear monthly update for a board or senior management meeting.</p>
+          <ul><li>Collect updates and validate figures with owners</li><li>Structure a concise narrative around results, risks and decisions</li><li>Format slides, tables and supporting notes</li><li>Proofread for consistency and clarity</li><li>Maintain a record of decisions and follow-up actions</li></ul>
+          <p><strong>Work sample:</strong> A management briefing deck and monthly executive summary.</p>
+        </article>
+        <article class="card">
+          <div class="num">EA 12 · Office & Administrative Operations</div>
+          <h3>Administrative Systems & Process Improvement</h3>
+          <p><strong>Example:</strong> A small organisation is losing time because recurring administrative tasks are handled differently by each person.</p>
+          <ul><li>Map recurring processes and hand-off points</li><li>Build checklists, registers and standard templates</li><li>Track supplies, vendor requests and outstanding approvals</li><li>Set recurring reminders and review routines</li><li>Document improvements and handover procedures</li></ul>
+          <p><strong>Work sample:</strong> An administrative operations checklist and process-improvement log.</p>
+        </article>
+      </div>
+
+      <h3 style="color:#102638;margin:38px 0 8px">Illustrative executive inbox triage</h3>
+      <p style="color:#617383;font-size:.9rem">A sample of how incoming requests can be converted into a clear action list. Names and organisations are fictional.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Incoming request</th><th>Priority</th><th>Assistant action</th><th>Executive involvement</th><th>Follow-up</th></tr></thead>
+          <tbody>
+            <tr><td>Partner requests approval of revised meeting agenda</td><td>High</td><td>Check version, prepare summary and draft response</td><td>Approval required</td><td>Before close of business</td></tr>
+            <tr><td>Supplier submits an invoice with missing purchase reference</td><td>Medium</td><td>Request missing documentation and update register</td><td>Only if exception remains unresolved</td><td>Within two working days</td></tr>
+            <tr><td>Invitation to an external event next month</td><td>Normal</td><td>Check calendar and prepare a short relevance note</td><td>Attendance decision</td><td>Before RSVP deadline</td></tr>
+            <tr><td>Internal team requests a decision on a blocked deliverable</td><td>High</td><td>Summarise blocker, options and impact</td><td>Decision required</td><td>Same day</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="color:#102638;margin:34px 0 8px">Illustrative meeting action register</h3>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Action</th><th>Owner</th><th>Due date</th><th>Status</th><th>Assistant follow-up</th></tr></thead>
+          <tbody>
+            <tr><td>Circulate revised partner briefing pack</td><td>Programme Lead</td><td>04 Dec</td><td>In progress</td><td>Confirm final version and circulate</td></tr>
+            <tr><td>Share updated indicator dashboard</td><td>MEAL Focal Person</td><td>05 Dec</td><td>Pending</td><td>Send reminder and check source figures</td></tr>
+            <tr><td>Approve revised workshop budget</td><td>Director</td><td>06 Dec</td><td>Decision required</td><td>Prepare variance summary for approval</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="small-note">Illustrative example only. Dates, roles and actions are fictional.</p>
+    </div>
+  </section>
+
+  <section class="signature" id="signature">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Standout Work · Integrated Strengths</div>
+        <h2 class="section-title">Three signature projects that make this profile distinctive</h2>
+        <p>These combine MEAL, executive operations and analytical thinking into practical systems that solve real organisational problems. They are proposed portfolio demonstrations, not claims of completed client engagements.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="num">Signature 01 · Field-to-Decision Evidence Pack</div>
+          <h3>From field data to management action</h3>
+          <p>A connected workflow that links a results framework, digital data collection, data quality checks, a Power BI performance dashboard and a short management decision brief.</p>
+          <ul><li>Indicator reference sheet and tracking matrix</li><li>Kobo/ODK questionnaire structure</li><li>Data-quality checks and exception log</li><li>Dashboard with disaggregation and variance flags</li><li>One-page decision brief with action owners</li></ul>
+          <p><strong>Why it stands out:</strong> It demonstrates the full evidence chain rather than a dashboard in isolation.</p>
+        </article>
+        <article class="card">
+          <div class="num">Signature 02 · Community Voice-to-Action Loop</div>
+          <h3>Making accountability visible and actionable</h3>
+          <p>A confidential feedback-management workflow that receives, categorises, refers, tracks and closes community feedback while producing safe trend information for programme improvement.</p>
+          <ul><li>Feedback channel and intake guide</li><li>Restricted case register and escalation rules</li><li>Response-time and closure monitoring</li><li>Trend analysis without personal identifiers</li><li>Learning note showing recurring issues and adaptations</li></ul>
+          <p><strong>Why it stands out:</strong> It connects accountability to programme responsiveness and learning.</p>
+        </article>
+        <article class="card">
+          <div class="num">Signature 03 · Executive Office Control Centre</div>
+          <h3>One operating rhythm for a busy executive</h3>
+          <p>A practical weekly system bringing together the executive calendar, inbox priorities, meeting decisions, action tracker, travel plan, stakeholder follow-ups and expense exceptions.</p>
+          <ul><li>Daily executive priority digest</li><li>Weekly calendar and briefing pack</li><li>Meeting decision and action register</li><li>Stakeholder and correspondence tracker</li><li>Monthly expense and outstanding-approval summary</li></ul>
+          <p><strong>Why it stands out:</strong> It shows that executive assistance is proactive operational control, not just diary management.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="download" id="downloads">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Practical Resources</div>
+        <h2 class="section-title">Downloadable work-sample templates</h2>
+        <p>These editable CSV examples use fictional data. They can be opened in Excel or Google Sheets and adapted to an organisation's approved procedures.</p>
+      </div>
+      <div class="download-list">
+        <div class="download-item"><div><strong>MEAL Indicator Tracker</strong><span>Targets, actuals, progress, data sources and actions</span></div><a href="samples/meal-indicator-tracker.csv" download>Download CSV ↗</a></div>
+        <div class="download-item"><div><strong>Executive Action Register</strong><span>Owners, due dates, status, dependencies and escalation</span></div><a href="samples/executive-action-register.csv" download>Download CSV ↗</a></div>
+        <div class="download-item"><div><strong>Inbox Triage Register</strong><span>Priority, recommended response and follow-up date</span></div><a href="samples/executive-inbox-triage.csv" download>Download CSV ↗</a></div>
+        <div class="download-item"><div><strong>Community Feedback Register</strong><span>Issue category, referral, closure and confidentiality controls</span></div><a href="samples/community-feedback-register.csv" download>Download CSV ↗</a></div>
+      </div>
+      <p class="small-note">Templates are starting points, not substitutes for an organisation's safeguarding, data-protection, finance or records-management policies.</p>
+    </div>
+  </section>
+
+  <section id="approach">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="kicker">Working Approach</div>
+        <h2 class="section-title">How I turn a request into a reliable deliverable</h2>
+        <p>Whether supporting a programme team or an executive, I use a clear process that makes expectations, ownership and follow-through visible.</p>
+      </div>
+      <div class="process">
+        <div class="step"><strong>01 · UNDERSTAND</strong><h3>Clarify the outcome</h3><p>Confirm the purpose, audience, deadline, confidentiality requirements and definition of done.</p></div>
+        <div class="step"><strong>02 · ORGANISE</strong><h3>Build the system</h3><p>Set up the tracker, schedule, data tool, document structure or communication workflow.</p></div>
+        <div class="step"><strong>03 · DELIVER</strong><h3>Check quality</h3><p>Complete the work, verify details, flag risks and provide a clear status update.</p></div>
+        <div class="step"><strong>04 · FOLLOW THROUGH</strong><h3>Close the loop</h3><p>Track decisions, confirm completion, document learning and prepare the next action.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <div class="wrap contact-box">
+      <div>
+        <div class="kicker">Professional Enquiries</div>
+        <h2>Looking for dependable programme or executive support?</h2>
+        <p>I welcome opportunities in MEAL, research and programme support, project coordination, Executive Assistance and Virtual Assistance. I would be glad to discuss the outcomes your team needs and how I can contribute.</p>
+      </div>
+      <a class="btn" href="mailto:brightwriters75@gmail.com?subject=Professional%20Opportunity%20-%20MEAL%20or%20Executive%20Support">Contact Erick</a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 Erick Omondi · Professional Work Samples</span><span>MEAL · Programme Operations · Executive & Virtual Assistance · Analytics</span></div>
+</footer>
+</body>
+</html>
