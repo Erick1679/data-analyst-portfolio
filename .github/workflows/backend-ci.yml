@@ -104,10 +104,11 @@ jobs:
       - name: Build approved static site
         run: bash scripts/build-static-site.sh
 
-      - name: Verify all three career specialisations are published
+      - name: Verify all three career specialisations and portfolio resources are published
         run: |
-          grep -q "MEAL &amp; Programme Operations" dist/index.html
-          grep -q "Executive &amp; Virtual Assistance" dist/index.html
+          grep -q "MEAL &amp; Humanitarian Research" dist/index.html
+          grep -q "Data Analytics &amp; Information Management" dist/index.html
+          grep -q "Executive &amp; Programme Support" dist/index.html
           grep -q "Healthcare Executive Assistance" dist/index.html
           grep -q 'id="healthcare"' dist/work-samples.html
           grep -q "work-samples.html" dist/sitemap.xml
