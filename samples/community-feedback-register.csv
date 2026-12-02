@@ -1,4 +1,1 @@
 Case_ID,Date_Received,Channel,Issue_Category,Priority,Assigned_To,Referral_Status,Closure_Status,Days_Open,Confidentiality_Flag
-FB-001,2026-11-28,Help desk,Information request,Normal,Community Liaison,Not required,Closed,1,Standard
-FB-002,2026-11-29,Phone line,Distribution delay,High,Programme Focal Person,In progress,Open,3,Standard
-FB-003,2026-11-30,Partner focal point,Accessibility concern,Medium,Inclusion Focal Person,Referred,Open,2,Restricted
