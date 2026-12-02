@@ -110,6 +110,10 @@ jobs:
           grep -q "Data Analytics &amp; Information Management" dist/index.html
           grep -q "Executive &amp; Programme Support" dist/index.html
           grep -q "Healthcare Executive Assistance" dist/index.html
+          grep -q "August 2023 – June 2024" dist/work-samples.html
+          grep -q "925 structured interviews" dist/work-samples.html
+          grep -q "capabilities" dist/work-samples.html
+          if grep -qiE "Spiro|FLP Assembler|PAYGO customer" dist/index.html dist/work-samples.html; then exit 1; fi
           grep -q 'id="healthcare"' dist/work-samples.html
           grep -q "work-samples.html" dist/sitemap.xml
           test -s dist/samples/meal-indicator-tracker.csv
