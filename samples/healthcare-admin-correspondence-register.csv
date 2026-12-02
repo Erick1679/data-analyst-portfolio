@@ -1,0 +1,4 @@
+Record_ID,Date_Received,Channel,Administrative_Subject,Assigned_To,Priority,Response_Due,Status,Restricted_Access
+HCR-001,2026-12-01,Email,Partner meeting confirmation,Executive Assistant,Normal,2026-12-03,Open,No
+HCR-002,2026-12-01,Email,Request for signed nonclinical administrative letter,Office Manager,High,2026-12-02,Pending approval,No
+HCR-003,2026-12-02,Internal memo,Management report input,Department Lead,Medium,2026-12-04,In progress,No
