@@ -1,4 +1,1 @@
 Action_ID,Action,Owner,Priority,Due_Date,Status,Dependency,Escalation_Required,Next_Follow_Up
-ACT-001,Circulate revised partner briefing pack,Programme Lead,High,2026-12-04,In progress,Final content approval,No,2026-12-03
-ACT-002,Share updated indicator dashboard,MEAL Focal Person,High,2026-12-05,Pending,Source data validation,No,2026-12-04
-ACT-003,Approve revised workshop budget,Director,High,2026-12-06,Decision required,Variance summary,Yes,2026-12-03
