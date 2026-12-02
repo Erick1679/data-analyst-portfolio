@@ -1,28 +1,73 @@
 # Erick Omondi — Professional Portfolio
 
-A professional portfolio presenting three career specialisations, supported by documented employment experience, field research, technical capabilities and practical work products.
+A professional portfolio presenting MEAL and humanitarian research, data analytics and information management, and programme and executive operations. It brings together 8+ years of combined professional experience across learning design, executive support, field research and programme operations, supported by quantified achievements, technical project work and practical work products.
 
-## Career specialisations
+## Professional positioning
 
-1. **MEAL & Programme Operations** — humanitarian and education programme monitoring, evaluation, accountability, research, data quality, analysis, reporting and learning.
-2. **Executive & Virtual Assistance** — executive administration, inbox and calendar management, stakeholder coordination, travel, meeting administration, action tracking and operational follow-through.
-3. **Healthcare Executive Assistance** — nonclinical executive and administrative support for healthcare leaders, grounded in experience supporting the Managing Director at Prime Care Medical Group.
+1. **MEAL & Humanitarian Research** — field research, monitoring frameworks, digital data collection, data quality assurance, accountability, evaluation support, reporting and programme learning.
+2. **Data Analytics & Information Management** — Power BI, Power Query, DAX, advanced Excel, SQL, Python, R, Stata, SPSS, GIS mapping, data cleaning, statistical analysis and predictive analytics projects.
+3. **Programme & Executive Operations** — executive assistance, programme coordination, stakeholder management, meeting and travel logistics, action tracking, management reporting and nonclinical healthcare administration.
 
-The portfolio also retains technical data analytics, research and dashboard projects.
+## Quantified professional evidence
 
-## Evidence-led MEAL portfolio
+- **Médecins Sans Frontières (MSF):** approximately **925 structured interviews** across Dadaab and Kakuma—about **500 in Dadaab** and **425 in Kakuma**—plus key informant interviews and focus group discussions. Applied informed consent and confidentiality, checked data quality, cleaned and analysed data in Stata, and prepared **two camp-level findings reports**.
+- **Mizizi Elimu Afrika:** a **24-month** role (December 2024–November 2026) combining executive support and field education monitoring. Supported baseline, midline, endline and Post Distribution Monitoring; maintained indicator tracking and results frameworks; designed and maintained KoboToolbox and ODK tools; refreshed Power BI dashboards daily using Power Query, data models and DAX; analysed results by sex, age, disability and location; contributed to monthly, quarterly and donor reporting; reviewed partner reports and coached staff.
+- **Galactica Agency:** introduced a follow-up system that reduced response times by **20%** and revamped expense reporting, reducing errors by **25%**.
+- **Prime Care Medical Group:** supported the Managing Director with calendars, meetings, correspondence and travel, reducing scheduling conflicts by **30%**.
+- **Skill Cat:** contributed to a **25% increase in learner engagement** through curriculum design and learning objectives.
 
-The [professional work-samples page](work-samples.html) includes detailed case studies based on Erick Omondi's documented professional experience:
+## Employment dates
 
-- **Médecins Sans Frontières — Dadaab and Kakuma:** approximately 925 structured interviews (about 500 in Dadaab and 425 in Kakuma), key informant interviews, focus group discussions, informed consent, confidentiality, data quality checks, Stata cleaning and analysis, and camp-level findings reports.
-- **Mizizi Elimu Afrika:** KoboToolbox and ODK field-monitoring tools, validation rules, spot checks, baseline/midline/endline reporting, Post Distribution Monitoring, results frameworks, indicator tracking, Power BI dashboards, disaggregated analysis, partner report review, coaching and learning sessions.
-- **Household data management:** unique identifiers, household masterlists, longitudinal tracking and duplicate prevention.
-- **Community accountability:** support for accessible and confidential feedback and complaints mechanisms and analysis of feedback data to inform decisions.
-- **Evaluation quality:** Terms of Reference development for assessments and evaluations and review of consultant outputs.
-- **Partner capacity strengthening:** reporting review, tool guidance, data-quality coaching, training and follow-up.
-- **Spiro clean-energy data:** work with PAYGO customer information in an electric vehicle and LFP battery setting, including data accuracy checks and customer/usage trends.
+- Executive Assistant and Field Education Monitor — Mizizi Elimu Afrika: **December 2024–November 2026**.
+- Field Researcher and Data Collection Officer — Médecins Sans Frontières (Dadaab and Kakuma): **August 2023–June 2024**.
+- Executive Assistant to the CEO — Galactica Agency: **July 2021–July 2023**.
+- Executive Assistant to the Managing Director — Prime Care Medical Group: **October 2019–June 2021**.
+- Curriculum Designer — Skill Cat: **May 2018–September 2019**.
 
-The page expands the field-to-decision workflow, data quality dimensions, quantitative and qualitative analysis, reporting products and responsible data practice. It references recognised sector frameworks, including the Core Humanitarian Standard, OECD-DAC evaluation criteria, UNHCR data responsibility guidance and KoboToolbox data preparation guidance.
+## Skills and technology stack
+
+### MEAL and humanitarian practice
+- Results frameworks, indicator reference sheets, indicator tracking and variance monitoring.
+- Baseline, midline, endline and Post Distribution Monitoring.
+- KoboToolbox and ODK form design, validation rules and field testing.
+- Household masterlists, unique identifiers and longitudinal record management.
+- Accountability to Affected Populations, community feedback and complaints mechanisms.
+- Partner reporting, enumerator coaching, training and learning sessions.
+- Informed consent, confidentiality, safeguarding, Do No Harm and responsible data practice.
+
+### Data analytics and information management
+- Power BI dashboards, Power Query, DAX measures and data modelling.
+- Advanced Excel, PivotTables, formulas, data cleaning and validation.
+- SQL and Python; Pandas and NumPy in analytics projects.
+- Stata, SPSS and R for statistical analysis and quantitative research.
+- Scikit-learn, predictive analytics, classification and model evaluation in portfolio projects.
+- Plotly, Streamlit, data visualisation, dashboard storytelling and GIS mapping.
+- Git and GitHub for version-controlled project work.
+
+### Research, evaluation and learning
+- Structured interviews, key informant interviews and focus group discussions.
+- Quantitative and qualitative analysis, disaggregation and field verification.
+- Evaluation Terms of Reference, evaluation matrices and consultant-output quality review.
+- Findings reports, data briefs, management summaries and technical writing.
+- Learning reviews, partner capacity strengthening, facilitation and coaching.
+- Curriculum design, learning objectives and learner-engagement review.
+
+### Programme, executive and digital operations
+- Executive calendar and inbox management, correspondence and meeting coordination.
+- Stakeholder communication, action registers, follow-up systems and decision briefs.
+- Travel and event logistics, expense tracking and management reporting.
+- HubSpot CRM, Trello, Asana, ClickUp and Gantt charts.
+- Google Workspace, Microsoft Office, QuickBooks and Canva.
+- Nonclinical healthcare administration and confidential document handling.
+- Responsible AI use, AI-in-education monitoring and human review of outputs.
+
+Tool listings combine documented professional use and independent portfolio projects; the work samples show where capabilities have been applied.
+
+## Evidence-led MEAL work samples
+
+The [professional work-samples page](work-samples.html) includes detailed case studies and an eight-stage field-to-decision workflow covering preparation, collection, validation, analysis, interpretation, reporting, adaptation and learning.
+
+The page also references recognised sector frameworks, including the Core Humanitarian Standard, OECD-DAC evaluation criteria, UNHCR data responsibility guidance and KoboToolbox data preparation guidance.
 
 ## Downloadable working resources
 
@@ -39,24 +84,16 @@ The `samples/` directory contains structured CSV templates for:
 
 These are blank working templates. Populate them only with information that is authorised for the intended purpose. Do not add beneficiary, patient, partner or employer-confidential data to a public repository.
 
-## Professional background
+## Additional professional background
 
-The portfolio is grounded in experience documented in Erick Omondi's CV, including:
-
-- Executive Assistant and Field Education Monitor — Mizizi Elimu Afrika.
-- Field Researcher and Data Collection Officer — Médecins Sans Frontières (Kakuma and Dadaab).
-- FLP Assembler — Spiro, Electric Vehicle Department.
-- Executive Assistant to the CEO — Galactica Agency.
-- Executive Assistant to the Managing Director — Prime Care Medical Group.
-- Curriculum Designer — Skill Cat.
-- Enumerator — Zizi Afrique Foundation.
-- Community Mobilisation — Tuungane Youth Project.
+- Enumerator — Zizi Afrique Foundation: household survey data collection.
+- Community Mobilisation — Tuungane Youth Project: community and youth engagement.
 
 ## Healthcare scope
 
 Healthcare Executive Assistance is presented as nonclinical administrative support. It does not imply clinical qualifications or unverified experience with diagnosis, treatment, patient-care coordination, medical coding, insurance claims or electronic health record systems. Any access to sensitive clinical information requires employer authorisation, training and applicable privacy procedures.
 
-## Existing technical analytics portfolio
+## Independent analytics portfolio
 
 The original technical projects remain part of the portfolio:
 
@@ -72,7 +109,8 @@ Live portfolio: https://erick1679.github.io/data-analyst-portfolio/
 
 ## Contact
 
-The public portfolio contact address remains `brightwriters75@gmail.com`. The separate email intended for CV submissions and job-application correspondence is `omondierick1994@gmail.com`.
+Professional enquiries: `brightwriters75@gmail.com`  
+CVs and job applications: `omondierick1994@gmail.com`
 
 ## Author
 
