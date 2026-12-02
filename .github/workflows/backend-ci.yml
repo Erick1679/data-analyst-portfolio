@@ -110,8 +110,24 @@ jobs:
           grep -q "Data Analytics &amp; Information Management" dist/index.html
           grep -q "Executive &amp; Programme Support" dist/index.html
           grep -q "Nonclinical Healthcare Admin" dist/index.html
-          grep -q "August 2023 – June 2024" dist/work-samples.html
+          grep -q "August 2023 to June 2024" dist/work-samples.html
           grep -q "925 structured interviews" dist/work-samples.html
+          python - <<'PY'
+          from pathlib import Path
+
+          targets = [
+              "dist/index.html",
+              "dist/work-samples.html",
+              "dist/insights.html",
+              "dist/project-global-analytics.html",
+              "README.md",
+          ]
+          forbidden = (chr(0x2014), chr(0x2013))
+          for target in targets:
+              content = Path(target).read_text(encoding="utf-8")
+              if any(mark in content for mark in forbidden):
+                  raise SystemExit(f"Em dash or en dash found in {target}")
+          PY
           grep -q "capabilities" dist/work-samples.html
           if grep -qiE "Spiro|FLP Assembler|PAYGO customer" dist/index.html dist/work-samples.html; then exit 1; fi
           grep -q 'id="healthcare"' dist/work-samples.html

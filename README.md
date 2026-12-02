@@ -1,28 +1,28 @@
-# Erick Omondi — Professional Portfolio
+# Erick Omondi: Professional Portfolio
 
 A professional portfolio presenting MEAL and humanitarian research, data analytics and information management, and programme and executive operations. It brings together 8+ years of combined professional experience across learning design, executive support, field research and programme operations, supported by quantified achievements, technical project work and practical work products.
 
 ## Professional positioning
 
-1. **MEAL & Humanitarian Research** — field research, monitoring frameworks, digital data collection, data quality assurance, accountability, evaluation support, reporting and programme learning.
-2. **Data Analytics & Information Management** — Power BI, Power Query, DAX, advanced Excel, SQL, Python, R, Stata, SPSS, GIS mapping, data cleaning, statistical analysis and predictive analytics projects.
-3. **Programme & Executive Operations** — executive assistance, programme coordination, stakeholder management, meeting and travel logistics, action tracking, management reporting and nonclinical healthcare administration.
+1. **MEAL & Humanitarian Research:** field research, monitoring frameworks, digital data collection, data quality assurance, accountability, evaluation support, reporting and programme learning.
+2. **Data Analytics & Information Management:** Power BI, Power Query, DAX, advanced Excel, SQL, Python, R, Stata, SPSS, GIS mapping, data cleaning, statistical analysis and predictive analytics projects.
+3. **Programme & Executive Operations:** executive assistance, programme coordination, stakeholder management, meeting and travel logistics, action tracking, management reporting and nonclinical healthcare administration.
 
 ## Quantified professional evidence
 
-- **Médecins Sans Frontières (MSF):** approximately **925 structured interviews** across Dadaab and Kakuma—about **500 in Dadaab** and **425 in Kakuma**—plus key informant interviews and focus group discussions. Applied informed consent and confidentiality, checked data quality, cleaned and analysed data in Stata, and prepared **two camp-level findings reports**.
-- **Mizizi Elimu Afrika:** a **24-month** role (December 2024–November 2026) combining executive support and field education monitoring. Supported baseline, midline, endline and Post Distribution Monitoring; maintained indicator tracking and results frameworks; designed and maintained KoboToolbox and ODK tools; refreshed Power BI dashboards daily using Power Query, data models and DAX; analysed results by sex, age, disability and location; contributed to monthly, quarterly and donor reporting; reviewed partner reports and coached staff.
+- **Médecins Sans Frontières (MSF):** approximately **925 structured interviews** across Dadaab and Kakuma (about **500 in Dadaab** and **425 in Kakuma**), plus key informant interviews and focus group discussions. Applied informed consent and confidentiality, checked data quality, cleaned and analysed data in Stata, and prepared **two camp-level findings reports**.
+- **Mizizi Elimu Afrika:** a **24-month** role (December 2024 to November 2026) combining executive support and field education monitoring. Supported baseline, midline, endline and Post Distribution Monitoring; maintained indicator tracking and results frameworks; designed and maintained KoboToolbox and ODK tools; refreshed Power BI dashboards daily using Power Query, data models and DAX; analysed results by sex, age, disability and location; contributed to monthly, quarterly and donor reporting; reviewed partner reports and coached staff.
 - **Galactica Agency:** introduced a follow-up system that reduced response times by **20%** and revamped expense reporting, reducing errors by **25%**.
 - **Prime Care Medical Group:** supported the Managing Director with calendars, meetings, correspondence and travel, reducing scheduling conflicts by **30%**.
 - **Skill Cat:** contributed to a **25% increase in learner engagement** through curriculum design and learning objectives.
 
 ## Employment dates
 
-- Executive Assistant and Field Education Monitor — Mizizi Elimu Afrika: **December 2024–November 2026**.
-- Field Researcher and Data Collection Officer — Médecins Sans Frontières (Dadaab and Kakuma): **August 2023–June 2024**.
-- Executive Assistant to the CEO — Galactica Agency: **July 2021–July 2023**.
-- Executive Assistant to the Managing Director — Prime Care Medical Group: **October 2019–June 2021**.
-- Curriculum Designer — Skill Cat: **May 2018–September 2019**.
+- Executive Assistant and Field Education Monitor, Mizizi Elimu Afrika: **December 2024 to November 2026**.
+- Field Researcher and Data Collection Officer, Médecins Sans Frontières (Dadaab and Kakuma): **August 2023 to June 2024**.
+- Executive Assistant to the CEO, Galactica Agency: **July 2021 to July 2023**.
+- Executive Assistant to the Managing Director, Prime Care Medical Group: **October 2019 to June 2021**.
+- Curriculum Designer, Skill Cat: **May 2018 to September 2019**.
 
 ## Skills and technology stack
 
@@ -86,8 +86,8 @@ These are blank working templates. Populate them only with information that is a
 
 ## Additional professional background
 
-- Enumerator — Zizi Afrique Foundation: household survey data collection.
-- Community Mobilisation — Tuungane Youth Project: community and youth engagement.
+- Enumerator, Zizi Afrique Foundation: household survey data collection.
+- Community Mobilisation, Tuungane Youth Project: community and youth engagement.
 
 ## Healthcare scope
 
