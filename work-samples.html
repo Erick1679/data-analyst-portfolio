@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Explore Erick Omondi’s MEAL and humanitarian research, 925 MSF field interviews, Power BI and digital data collection, programme analytics and executive operations experience.">
+  <meta name="description" content="Explore Erick Omondi’s humanitarian field research in Dadaab and Kakuma, 925 MSF interviews, AI implementation monitoring across 15 schools with FAbAI and Mizizi Elimu Africa, and programme analytics.">
   <meta name="theme-color" content="#102638">
   <link rel="canonical" href="https://thebrightsanalytics.netlify.app/work-samples.html">
   <meta property="og:type" content="website">
@@ -60,6 +60,27 @@
     .experience .card{box-shadow:none}
     .role{color:var(--teal);font-weight:750;font-size:.82rem}
     .date{color:#7b8994;font-size:.8rem;margin:3px 0 10px}
+    .case-image{margin:14px 0 16px;overflow:hidden;border-radius:12px;background:#e8eeee}
+    .case-image img{display:block;width:100%;height:210px;object-fit:cover}
+    .image-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .image-pair img{height:170px;border-radius:8px}
+    .case-image figcaption{padding:8px 11px;font-size:.7rem;line-height:1.45;color:#71818d;background:#f7faf9}
+    .story-wide{grid-column:1/-1;padding:0;overflow:hidden}
+    .story-wide-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:0}
+    .story-copy{padding:28px}
+    .story-visual{background:#edf3f4;padding:22px;display:flex;flex-direction:column;justify-content:center;gap:16px}
+    .story-visual img{width:100%;height:240px;object-fit:cover;border-radius:12px}
+    .story-visual figcaption{font-size:.72rem;color:#687b87;line-height:1.5}
+    .school-proof{background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+    .school-proof strong{display:block;color:var(--navy);font-size:2.2rem;line-height:1.1}
+    .school-proof span{font-size:.8rem;color:var(--muted)}
+    .school-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:8px;margin:14px 0}
+    .school-grid span{display:grid;place-items:center;aspect-ratio:1;border-radius:9px;background:#dff0ed;color:#236b67;font-weight:850;font-size:.78rem}
+    .story-tags{display:flex;gap:7px;flex-wrap:wrap;margin-top:14px}
+    .story-tags span{padding:6px 10px;border-radius:999px;background:#edf3f4;color:#345866;font-size:.73rem;font-weight:800}
+    .insight-strip{margin-top:16px;padding:15px 17px;border-left:4px solid var(--gold);background:#fff9ef;border-radius:8px;color:#66543b;font-size:.86rem}
+    .field-notes{margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+    .field-notes strong{color:var(--navy)}
     .sample{background:var(--soft)}
     .table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;margin:22px 0 30px}
     table{width:100%;border-collapse:collapse;min-width:680px;font-size:.84rem}
@@ -99,6 +120,8 @@
     footer{background:#0b1b28;color:#c0d0d8;padding:26px 0;font-size:.82rem}
     footer .wrap{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
     @media(max-width:900px){.hero-grid{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.proof-grid{grid-template-columns:repeat(2,1fr)}.process{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:900px){.story-wide-inner{grid-template-columns:1fr}.story-visual{padding:22px}}
+    @media(max-width:650px){.story-copy{padding:22px}.story-visual img{height:200px}.case-image img{height:190px}}
     @media(max-width:650px){.nav{padding:15px 0;align-items:flex-start;flex-direction:column}.links{gap:12px}.hero{padding:64px 0}.grid,.split,.download-list{grid-template-columns:1fr}.proof-grid{grid-template-columns:1fr 1fr}.process{grid-template-columns:1fr 1fr}section{padding:58px 0}.contact-box{align-items:flex-start;flex-direction:column}}
   </style>
 </head>
@@ -109,6 +132,7 @@
     <nav class="links" aria-label="Work sample navigation">
       <a href="index.html">Home</a>
       <a href="#meal">MEAL &amp; Research</a>
+      <a href="#ai-learning">AI in Education</a>
       <a href="#capabilities">Skills &amp; Tools</a>
       <a href="#executive">Executive Support</a>
       <a href="#healthcare">Healthcare EA</a>
@@ -124,7 +148,7 @@
       <div>
         <div class="eyebrow">Professional Portfolio · Selected Work Samples</div>
         <h1>Field evidence. Measurable improvements. Reliable operations.</h1>
-        <p>I combine MEAL and humanitarian field research, data analytics and programme operations. My work spans approximately 925 structured MSF interviews across Dadaab and Kakuma, digital monitoring tools, Power BI dashboards, partner support and executive-office systems that keep priorities moving.</p>
+        <p>I combine MEAL and humanitarian field research, data analytics and programme operations. My work spans approximately 925 structured MSF interviews across Dadaab and Kakuma, AI implementation monitoring across 15 schools in partnership with FAbAI and Mizizi Elimu Africa, digital monitoring tools, Power BI dashboards, partner support and executive-office systems that keep priorities moving.</p>
         <p class="sub">A practical evidence portfolio for MEAL, humanitarian research, data analytics, information management, programme coordination and executive support opportunities.</p>
         <div class="actions">
           <a class="btn primary" href="#meal">Explore MEAL Samples</a>
@@ -373,12 +397,19 @@
       <div class="section-head" style="margin-top:52px">
         <div class="kicker">Field Evidence & Technical Practice</div>
         <h2 class="section-title">From the interview to the decision: how I work with programme evidence</h2>
-        <p>My strongest MEAL contribution is the ability to connect field realities, sound data collection, careful analysis and practical programme decisions. The following case studies describe work undertaken in my professional roles and the methods I used.</p>
+        <p>My strongest MEAL contribution is the ability to connect field realities, sound data collection, careful analysis and practical programme decisions. The following case studies combine documented responsibilities with practical reflections on field research, programme monitoring and the introduction of AI into learning. They show how I connect people, technology, data quality and evidence-informed decisions.</p>
       </div>
 
       <div class="grid">
         <article class="card">
           <div class="num">FIELD CASE STUDY 01 · MSF</div>
+          <figure class="case-image">
+            <div class="image-pair">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Daadab_Refugee_Camp.jpg?width=1000" alt="Aerial view of Dadaab refugee camp in Dagahaley, Kenya" loading="lazy">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kakuma_refugee_camp.png?width=1000" alt="Contextual view of Kakuma refugee camp in Turkana County, Kenya" loading="lazy">
+            </div>
+            <figcaption>Contextual photographs of Dadaab and Kakuma, not photographs of my own fieldwork. Dadaab: David Kabiru, Wikimedia Commons, CC BY-SA 4.0. Kakuma: Empowerlink, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Daadab_Refugee_Camp.jpg" target="_blank" rel="noopener noreferrer">Dadaab source and licence</a> · <a href="https://commons.wikimedia.org/wiki/File:Kakuma_refugee_camp.png" target="_blank" rel="noopener noreferrer">Kakuma source and licence</a>.</figcaption>
+          </figure>
           <h3>Humanitarian field research across Dadaab and Kakuma</h3>
           <p><strong>Assignment:</strong> Field Researcher and Data Collection Officer with Médecins Sans Frontières, August 2023 to June 2024.</p>
           <p><strong>Fieldwork scale:</strong> Approximately <strong>925 structured interviews across two refugee-camp settings</strong> (about <strong>500 in Dadaab</strong> and <strong>425 in Kakuma</strong>), plus key informant interviews and focus group discussions. Prepared <strong>two camp-level findings reports</strong>, one for each location.</p>
@@ -391,6 +422,12 @@
             <li>Worked with multicultural field teams and translated field evidence into findings that could inform programme learning and adjustment.</li>
           </ul>
           <p><strong>What this demonstrates:</strong> Field discipline, respondent engagement, ethical data collection, data quality control, statistical analysis, reporting and the ability to work in complex humanitarian environments.</p>
+          <div class="field-notes">
+            <strong>What the field experience taught me</strong>
+            <p>Field research in a refugee setting calls for more than technical accuracy. It calls for patience, consistency and respect. An interview is a conversation with a person, not simply a row waiting to be completed. I learned to keep the research instrument and consent process in view while listening carefully, recording responses accurately and staying alert to gaps or inconsistencies. Fieldwork is a sequence of small decisions: explaining the purpose clearly, keeping questions consistent, allowing people time to respond, avoiding assumptions and recording what was actually said rather than what a researcher expects to hear.</p>
+            <p>Working across Dadaab and Kakuma also reinforced the importance of keeping each camp's evidence visible in its own right. The two reports gave programme teams a clearer basis for understanding findings in each setting rather than flattening the fieldwork into one undifferentiated dataset.</p>
+            <p><strong>My professional takeaway:</strong> Good humanitarian data is built before analysis begins. It depends on trust, ethical practice, reliable field records and a disciplined quality check. Stata can help reveal patterns, but the integrity of those patterns depends on the care taken during collection.</p>
+          </div>
           <div class="pill">~925 interviews</div><div class="pill">Dadaab + Kakuma</div><div class="pill">Stata</div><div class="pill">KII / FGD</div>
         </article>
 
@@ -410,6 +447,43 @@
           </ul>
           <p><strong>What this demonstrates:</strong> A connected monitoring cycle, starting with tool design and source-data checks and continuing through indicator analysis, visual reporting, partner support and management action.</p>
           <div class="pill">KoboToolbox</div><div class="pill">ODK</div><div class="pill">Power BI</div><div class="pill">DAX</div><div class="pill">PDM</div>
+        </article>
+
+        <article class="card story-wide" id="ai-learning">
+          <div class="story-wide-inner">
+            <div class="story-copy">
+              <div class="num">AI IN EDUCATION CASE STUDY 03 · MIZIZI ELIMU AFRICA + FABAI</div>
+              <h3>Bringing artificial intelligence into everyday learning across 15 schools</h3>
+              <p><strong>Project:</strong> AI implementation in learning across <strong>15 schools in the Nairobi Metropolitan Area</strong>, delivered through a partnership between <strong>FAbAI and Mizizi Elimu Africa</strong>.</p>
+              <p><strong>My perspective:</strong> I approached this work as an education implementation and monitoring exercise, not simply a technology demonstration. The important question was not whether an AI tool could produce an answer. It was whether its use could support a meaningful learning experience, fit the classroom context and remain subject to human judgement.</p>
+              <p>Working around school-based implementation brought the conversation closer to the realities of teaching and learning. Every school has its own routines, resources, levels of digital confidence and classroom needs. A tool that looks impressive in a demonstration still has to make sense to the teacher standing in front of learners. The experience also highlighted the difference between AI access and meaningful AI integration. Access introduces a tool; integration asks whether it fits the curriculum, supports the teacher, helps learners think and can be used responsibly in the conditions of a real classroom.</p>
+              <p><strong>Implementation lenses I brought to the work:</strong></p>
+              <ul>
+                <li><strong>Classroom relevance:</strong> looking at how AI-supported activities connect to lesson objectives, subject content and the learners' level.</li>
+                <li><strong>Teacher agency:</strong> keeping the educator in control of explanations, lesson decisions and the final use of AI-generated material.</li>
+                <li><strong>Output quality:</strong> checking AI responses with human judgement rather than treating generated content as automatically correct.</li>
+                <li><strong>Learner experience:</strong> considering whether AI encourages curiosity, questions and active participation instead of replacing independent thinking.</li>
+                <li><strong>Responsible use:</strong> paying attention to accuracy, age appropriateness, privacy and the boundaries of what should be entered into AI tools.</li>
+                <li><strong>Implementation learning:</strong> recognising differences between schools and the importance of documenting what works, what needs support and what should be adjusted.</li>
+              </ul>
+              <div class="insight-strip"><strong>My key learning:</strong> Successful AI in education is not measured by the number of prompts entered. It is measured by whether teachers remain empowered, learners remain engaged and the technology improves the quality of learning without replacing human judgement. The strongest implementation balances curiosity with verification, speed with accuracy, and innovation with the professional judgement of educators.</div>
+              <div class="story-tags"><span>15 schools</span><span>Nairobi Metropolitan Area</span><span>AI in learning</span><span>Human oversight</span><span>Implementation monitoring</span></div>
+            </div>
+            <div class="story-visual">
+              <figure>
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kenyan_teacher_training_students.jpg?width=1200" alt="Teacher guiding learners during a digital literacy activity at a Kenyan primary school" loading="lazy">
+                <figcaption>Contextual photograph of digital learning in a Kenyan school. It is not a photograph from the 15-school FAbAI and Mizizi project. Photo: Queen Asali, Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Kenyan_teacher_training_students.jpg" target="_blank" rel="noopener noreferrer">Image source and licence</a>.</figcaption>
+              </figure>
+              <div class="school-proof">
+                <strong>15 schools</strong>
+                <span>Project reach across the Nairobi Metropolitan Area</span>
+                <div class="school-grid" role="img" aria-label="Fifteen markers representing the fifteen participating schools">
+                  <span>01</span><span>02</span><span>03</span><span>04</span><span>05</span><span>06</span><span>07</span><span>08</span><span>09</span><span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span>
+                </div>
+                <span>Each marker represents one participating school. School names are not displayed.</span>
+              </div>
+            </div>
+          </div>
         </article>
 
         <article class="card">
