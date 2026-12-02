@@ -62,6 +62,8 @@
     .date{color:#7b8994;font-size:.8rem;margin:3px 0 10px}
     .case-image{margin:14px 0 16px;overflow:hidden;border-radius:12px;background:#e8eeee}
     .case-image img{display:block;width:100%;height:210px;object-fit:cover}
+    .image-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+    .image-pair img{height:170px;border-radius:8px}
     .case-image figcaption{padding:8px 11px;font-size:.7rem;line-height:1.45;color:#71818d;background:#f7faf9}
     .story-wide{grid-column:1/-1;padding:0;overflow:hidden}
     .story-wide-inner{display:grid;grid-template-columns:1.1fr .9fr;gap:0}
@@ -402,8 +404,11 @@
         <article class="card">
           <div class="num">FIELD CASE STUDY 01 · MSF</div>
           <figure class="case-image">
-            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Daadab_Refugee_Camp.jpg?width=1200" alt="Aerial view of Dadaab refugee camp in Dagahaley, Kenya" loading="lazy">
-            <figcaption>Contextual image of Dadaab, not a photograph of my own fieldwork. Photo: David Kabiru, Wikimedia Commons, CC BY-SA 4.0. <a href="https://commons.wikimedia.org/wiki/File:Daadab_Refugee_Camp.jpg" target="_blank" rel="noopener noreferrer">Image source and licence</a>.</figcaption>
+            <div class="image-pair">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Daadab_Refugee_Camp.jpg?width=1000" alt="Aerial view of Dadaab refugee camp in Dagahaley, Kenya" loading="lazy">
+              <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Kakuma_refugee_camp.png?width=1000" alt="Contextual view of Kakuma refugee camp in Turkana County, Kenya" loading="lazy">
+            </div>
+            <figcaption>Contextual photographs of Dadaab and Kakuma, not photographs of my own fieldwork. Dadaab: David Kabiru, Wikimedia Commons, CC BY-SA 4.0. Kakuma: Empowerlink, Wikimedia Commons, CC0 1.0. <a href="https://commons.wikimedia.org/wiki/File:Daadab_Refugee_Camp.jpg" target="_blank" rel="noopener noreferrer">Dadaab source and licence</a> · <a href="https://commons.wikimedia.org/wiki/File:Kakuma_refugee_camp.png" target="_blank" rel="noopener noreferrer">Kakuma source and licence</a>.</figcaption>
           </figure>
           <h3>Humanitarian field research across Dadaab and Kakuma</h3>
           <p><strong>Assignment:</strong> Field Researcher and Data Collection Officer with Médecins Sans Frontières, August 2023 to June 2024.</p>
