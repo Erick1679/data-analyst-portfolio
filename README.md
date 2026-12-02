@@ -1,6 +1,6 @@
 # Erick Omondi — Professional Portfolio
 
-A professional portfolio presenting MEAL and humanitarian research, data analytics and information management, and programme and executive operations. It is grounded in documented employment experience, quantified achievements, technical project work and practical work products.
+A professional portfolio presenting MEAL and humanitarian research, data analytics and information management, and programme and executive operations. It brings together 8+ years of combined professional experience across learning design, executive support, field research and programme operations, supported by quantified achievements, technical project work and practical work products.
 
 ## Professional positioning
 
