@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Explore Erick Omondi’s insights on analytics, humanitarian research, refugee fieldwork and AI in education.">
     <meta name="author" content="Erick Omondi">
-    <title>Research Insights | The Brights Analytics</title>
+    <title>Five Insights on Data, Research, Fieldwork and AI | The Brights Analytics</title>
     <link rel="icon" href="images/brights/The_Brights_Analytics_Approved_Favicon.ico">
 
     <style>
@@ -167,7 +167,7 @@
 
         .article-directory {
             display: grid;
-            grid-template-columns: repeat(3, minmax(0, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(235px, 1fr));
             gap: 24px;
             padding: 20px 0 60px;
         }
@@ -543,36 +543,31 @@
 
                 <a href="#decision" class="directory-card">
                     <span class="directory-number">ARTICLE 01</span>
-                    <h3>The Decision Before the Dashboard</h3>
+                    <h3>The Dashboard Isn't the Decision</h3>
                     <p>
-                        Why the most valuable analytics work begins
-                        with understanding the decision rather than
-                        selecting a visualisation.
+                        How to move beyond attractive charts by defining the decision, checking the data and turning analysis into practical action.
                     </p>
                 </a>
 
                 <a href="#forecasts" class="directory-card">
                     <span class="directory-number">ARTICLE 02</span>
-                    <h3>Forecasts Are Not Promises</h3>
+                    <h3>A Forecast Is a Hypothesis, Not a Promise</h3>
                     <p>
-                        Understanding model reliability, data leakage,
-                        uncertainty and responsible business forecasting.
+                        A practical guide to time-aware model testing, leakage, uncertainty, useful error measures and responsible forecasting.
                     </p>
                 </a>
 
                 <a href="#research" class="directory-card">
                     <span class="directory-number">ARTICLE 03</span>
-                    <h3>Research That Stands Up to Questions</h3>
+                    <h3>Research That Can Take a Question</h3>
                     <p>
-                        How clear methodology, credible sources
-                        and careful interpretation strengthen
-                        professional research.
+                        How to build credible evidence through clear questions, appropriate methods, ethical data handling and defensible conclusions.
                     </p>
                 </a>
 
                 <a href="insights-dadaab-kakuma.html" class="directory-card">
                     <span class="directory-number">FIELD INSIGHT 04</span>
-                    <h3>What Fieldwork Taught Me in Dadaab and Kakuma</h3>
+                    <h3>925 Interviews, Two Settings, One Responsibility</h3>
                     <p>
                         A first-person reflection on 925 interviews,
                         ethical listening, field realities and the
@@ -582,7 +577,7 @@
 
                 <a href="insights-ai-learning-15-schools.html" class="directory-card">
                     <span class="directory-number">EDUCATION INSIGHT 05</span>
-                    <h3>AI in the Classroom Is a People Project First</h3>
+                    <h3>Beyond the Prompt: AI in the Classroom</h3>
                     <p>
                         Lessons from AI implementation in learning
                         across 15 schools in Nairobi Metropolitan Area,
@@ -618,15 +613,11 @@
                     </span>
 
                     <h2 class="article-title">
-                        The Decision Before the Dashboard
+                        The Dashboard Isn't the Decision: Turning Business Data into Action
                     </h2>
 
                     <p class="article-summary">
-                        Businesses increasingly have access to sophisticated
-                        dashboards, automated reports and analytical tools.
-                        Yet access to more information does not automatically
-                        produce better decisions. The real value of analytics
-                        begins with asking the right questions.
+                        A dashboard can display a thousand numbers and still leave a leadership team asking the same question: what should we do next? The difference between reporting activity and delivering insight lies in the questions, definitions and decisions behind the charts.
                     </p>
 
                     <div class="article-meta">
@@ -777,6 +768,31 @@
                         alternatives and make informed decisions.
                     </p>
 
+
+                    <h3>Agree on what the numbers actually mean</h3>
+                    <p>One of the most underestimated sources of reporting confusion is inconsistent metric definition. Two departments may use the same label while calculating it differently. One team may define an active customer by a purchase in the last 30 days; another may count anyone who has logged in. Both figures can be internally correct and still be unsuitable for comparison.</p>
+                    <p>A useful metric definition should state its numerator, denominator, time period, inclusion and exclusion rules, source system and refresh frequency. If a return is recorded after the original sale, for example, the reporting rules should make clear how that return affects revenue and which reporting period receives the adjustment.</p>
+                    <p>The same care is required in programme monitoring. An indicator needs a clear definition, calculation method, disaggregation, source and reporting period. In my programme reporting work, maintaining indicator tracking tables and comparing actual progress against targets has shown how quickly a result becomes difficult to interpret when the definition or source is unclear. I think of a metric definition as an agreement between the people who produce information and the people who use it.</p>
+
+                    <h3>Understand the grain of the data before joining it</h3>
+                    <p>Every dataset has a level of detail, often called its grain. A sales table may contain one row per transaction line; a customer table may contain one row per customer; a branch table may contain one row per location. Joining these tables without understanding their relationships can multiply records and inflate totals.</p>
+                    <p>Before building measures, an analyst should understand unique identifiers, one-to-one and one-to-many relationships, date fields, duplicate records and the intended level of aggregation. A transaction joined to several customer-contact records, for example, may appear more than once. The resulting chart can look plausible while reporting an incorrect total.</p>
+                    <p>This is why data modelling is not merely a technical step in Power BI. Power Query can help prepare and transform information; a well-designed model and carefully written DAX measures can make calculations reusable. None of these tools can compensate for a misunderstood source or an incorrect relationship.</p>
+
+                    <h3>Look beyond the headline figure</h3>
+                    <p>Aggregated results are useful for seeing the overall direction, but they can hide the experience of different groups. A business might report rising customer satisfaction while a particular branch is receiving more complaints. An education programme may be meeting an overall target while learners in one location or age group are being left behind.</p>
+                    <p>Disaggregation helps expose those differences. In my education monitoring work, I have analysed results across sex, age, disability and location. These dimensions do not simply make a report longer; they help leaders ask whether progress is equitable and where further investigation may be required. Disaggregation should, however, be guided by data quality and privacy. Very small groups may need careful treatment to avoid identifying individuals.</p>
+                    <p>Comparisons also need context. A rise in complaints may look alarming until it is considered alongside a large increase in the number of customers served. A monthly sales decline may reflect seasonality rather than a structural problem. Rates, denominators, time periods and changes in collection procedures can all alter interpretation. Segmentation is a starting point for better questions, not proof of cause.</p>
+
+                    <h3>Make the dashboard part of an operating rhythm</h3>
+                    <p>A dashboard that is opened once and then forgotten has not delivered much value. The strongest reporting products are connected to a routine: a weekly review, a monthly performance meeting, a stock-planning cycle or a programme reflection session. Each routine should make clear who reviews the information, who investigates exceptions and who records decisions.</p>
+                    <p>That means assigning ownership for source data, refresh schedules, metric definitions and issue resolution. It also means collecting feedback from users. If managers repeatedly export a chart to add a missing breakdown, the report may need redesign. If a measure is never used, it may not belong on the main page. Reporting products should evolve as the decisions and information needs evolve.</p>
+
+                    <h3>Move from finding to recommendation responsibly</h3>
+                    <p>A useful analytical report separates what the data shows, what the analyst believes may explain it and what action is recommended. An observed relationship does not automatically prove causation. If sales rise after a campaign, other factors such as seasonality, pricing or stock availability may also have contributed.</p>
+                    <p>Recommendations should reflect the strength of the evidence. Sometimes the right action is to intervene. Sometimes it is to run a smaller test, collect additional information or monitor the trend for another period. A concise decision brief can state the question, key finding, evidence, main limitation, options and next action with an owner and timeframe. It gives a decision-maker a route from evidence to follow-through.</p>
+                    <p>The real test of business intelligence is not how many visuals fit on a screen. It is whether the organisation can see what is happening, understand why it may be happening and respond with better judgement. A dashboard should make a good conversation possible. It should never pretend to replace one.</p>
+
                     <div class="insight-box">
                         <strong>Practical takeaway</strong>
                         <p>
@@ -841,15 +857,11 @@
                     </span>
 
                     <h2 class="article-title">
-                        Forecasts Are Not Promises
+                        A Forecast Is a Hypothesis, Not a Promise: The Discipline Behind Reliable Predictions
                     </h2>
 
                     <p class="article-summary">
-                        Predictive analytics offers powerful opportunities
-                        for planning and decision making. However,
-                        an accurate looking prediction is not necessarily
-                        a reliable prediction. Understanding uncertainty
-                        is essential to using forecasting responsibly.
+                        Predictive models can help organisations prepare for what may happen next. But a precise-looking number is not a guarantee. Reliable forecasting depends on sound data, time-aware evaluation, realistic assumptions and honest communication of uncertainty.
                     </p>
 
                     <div class="article-meta">
@@ -1029,6 +1041,33 @@
                         when models are used repeatedly.
                     </p>
 
+
+                    <h3>Start with a baseline and a clear forecast horizon</h3>
+                    <p>Before selecting an algorithm, establish what a reasonable simple forecast can achieve. Depending on the problem, a baseline might use the most recent observation, a historical average or the value from the same period in the previous season. A complex model should demonstrate that it adds meaningful value beyond this benchmark.</p>
+                    <p>The forecast horizon matters just as much. A model intended to estimate demand tomorrow may not be suitable for planning the next quarter. A forecast for total monthly demand may not support decisions about individual branches or product lines. The target, unit of analysis, update frequency and horizon should be agreed before modelling begins.</p>
+                    <p>Complexity can create a false sense of progress. If a simple seasonal baseline performs as well as a more elaborate model, the simpler approach may be easier to explain, maintain and operate. The objective is not to use the most advanced algorithm available; it is to select a method that performs reliably for the decision at hand.</p>
+
+                    <h3>Choose error measures that reflect the decision</h3>
+                    <p>Mean Absolute Error (MAE) describes the average magnitude of prediction errors in the original unit of the target. It is often straightforward to explain to a business audience. Root Mean Squared Error (RMSE) gives greater weight to larger errors, which can be useful when unusually large misses carry substantial consequences.</p>
+                    <p>Percentage-based measures can help compare errors across different scales, but they require care. Mean Absolute Percentage Error (MAPE), for example, becomes undefined or unstable when actual values are zero or close to zero. No single metric is universally best.</p>
+                    <p>For an inventory decision, under-forecasting may lead to stockouts and lost sales, while over-forecasting may tie up cash and increase storage costs. These consequences are not necessarily equal. A useful evaluation may therefore examine error by product or period and consider the operational cost of different types of mistake, not only the average statistical score.</p>
+                    <p>It is also important to examine residuals. Are errors consistently larger during peak periods? Does the model systematically under-predict certain branches? Are there patterns that suggest the model has missed seasonality or a relevant driver? A single aggregate metric can conceal these weaknesses.</p>
+
+                    <h3>Communicate a range of plausible outcomes</h3>
+                    <p>A single point forecast is easy to read, but it can create an illusion of certainty. Where the method supports it and the estimates have been evaluated appropriately, prediction intervals or scenario ranges can communicate how uncertain an estimate is.</p>
+                    <p>For planning, it may be more useful to discuss a central estimate alongside lower and upper planning scenarios. The range should not be presented as a guarantee that the outcome will fall inside it. It is an expression of uncertainty under the model's assumptions and evaluation conditions.</p>
+                    <p>Scenario analysis is also useful when decision-makers know that certain conditions may change. A retailer might consider what happens if supplier lead times increase, prices change or a promotional campaign performs differently from expected. These scenarios should be distinguished from the model's base forecast.</p>
+
+                    <h3>Monitor performance after deployment</h3>
+                    <p>Model evaluation does not end when a report is published. Once forecasts are used in operations, actual outcomes become available and performance should be reviewed. Monitoring can include forecast error over time, systematic bias, performance by segment, changes in input distributions and the frequency of missing or invalid inputs.</p>
+                    <p>Teams should agree in advance what triggers an investigation. A sustained increase in error, repeated under-forecasting in a critical segment or a major change in the business environment may require recalibration, retraining or a temporary return to a simpler method.</p>
+                    <p>There should also be a clear owner. Someone must be responsible for checking whether the model is still appropriate, recording changes and communicating when a forecast should not be relied upon. A model without operational ownership can quietly become an unmanaged source of risk.</p>
+
+                    <h3>Keep human judgement visible</h3>
+                    <p>Forecasts support decisions; they do not make decisions on behalf of the organisation. A manager may know about a planned closure, supplier disruption or policy change that is not yet reflected in historical data. That information should be assessed and documented rather than inserted informally without explanation.</p>
+                    <p>Good practice is to keep the model output, any human adjustment and the reason for that adjustment visible. This creates an audit trail and makes it possible to evaluate whether overrides improved or weakened the final forecast. Users should understand the prediction horizon, data sources, validation method, important assumptions and circumstances that call for caution.</p>
+                    <p>A responsible forecasting brief should therefore answer six questions: what is being forecast; what data was used; which method was selected and how it compared with a baseline; how time was respected during evaluation; what uncertainty and limitations remain; and who monitors performance after the forecast enters operational use.</p>
+
                     <div class="insight-box">
                         <strong>Practical takeaway</strong>
                         <p>
@@ -1093,15 +1132,11 @@
                     </span>
 
                     <h2 class="article-title">
-                        Research That Stands Up to Questions
+                        Research That Can Take a Question: How to Build Evidence People Can Trust
                     </h2>
 
                     <p class="article-summary">
-                        The credibility of professional research depends
-                        on more than convincing language. Strong research
-                        requires clear questions, appropriate methods,
-                        credible evidence and conclusions that can
-                        withstand careful examination.
+                        A polished report is not necessarily a strong report. Credible research is built through a clear question, an appropriate method, careful evidence handling, honest interpretation and writing that allows another person to follow the reasoning.
                     </p>
 
                     <div class="article-meta">
@@ -1324,6 +1359,34 @@
                         research should be accurate,
                         transparent, relevant and understandable.
                     </p>
+
+
+                    <h3>Field research makes methodology real</h3>
+                    <p>Between August 2023 and June 2024, I worked as a Field Researcher and Data Collection Officer with Médecins Sans Frontières, supporting research in Dadaab and Kakuma. The assignment involved approximately 925 structured interviews, alongside key informant interviews and focus group discussions. I also prepared two camp-level findings reports, one for each setting.</p>
+                    <p>That experience made the practical meaning of methodology very clear. The research instrument, the way a question is introduced, the consistency of recording and the handling of a participant's information all influence the evidence that eventually appears in a report. A method is not simply a paragraph written after analysis; it is the set of decisions that shapes how information is gathered and interpreted.</p>
+                    <p>Structured interviews provide a consistent basis for comparing responses. Key informant interviews can offer informed perspectives on issues and processes. Focus group discussions can bring out shared experiences, differing views and questions that deserve closer examination. These methods are complementary, but they are not interchangeable. Each has its own strengths and limitations.</p>
+                    <p>Working across two camp settings also reinforced the importance of context. Findings should not be blended simply because the same broad research questions were used. Keeping the Dadaab and Kakuma findings distinct in two camp-level reports helped preserve the context of each body of evidence.</p>
+
+                    <h3>Sampling and limitations shape what can be claimed</h3>
+                    <p>Researchers should explain who or what was included, how participants or records were selected and what that means for the conclusions. A large sample is not automatically representative, and a small qualitative sample is not automatically weak. The adequacy of a sample depends on the research purpose, design and claims being made.</p>
+                    <p>If a study was not designed to produce population-wide estimates, it should not make population-wide claims. If participation was limited by access, time or incomplete records, the limitation should be explained. Such caveats do not make a study worthless; they define the boundaries within which the findings should be interpreted.</p>
+
+                    <h3>Triangulation should deepen understanding, not manufacture agreement</h3>
+                    <p>When quantitative and qualitative findings are brought together, triangulation should be thoughtful. Different methods may reinforce one another, add context or reveal a tension that requires further investigation. They do not have to produce identical findings to be useful.</p>
+                    <p>A difference between what a survey records and what participants describe may itself be an important research question. The researcher should examine whether the methods asked different questions, covered different groups or captured different timeframes. It is not sound practice to select only the evidence that supports a preferred narrative.</p>
+
+                    <h3>Ethics and data management protect the evidence</h3>
+                    <p>Data quality and research ethics are connected. If a participant's response is recorded inaccurately, a duplicate is counted as another person or a missing value is silently replaced, the analysis may misrepresent the people or events it is intended to describe. Quality checks can include reviewing completeness, valid ranges, duplicates, internal consistency, date sequences and alignment with source documents.</p>
+                    <p>Digital tools such as KoboToolbox and ODK can support validation at the point of collection, but form logic does not remove the need for review, supervision and careful interpretation. Corrections should have a reason; exclusions should follow a defensible rule; unresolved limitations should be documented.</p>
+                    <p>Ethical practice also requires voluntary participation, confidentiality and careful handling of sensitive information. Personal data should not be collected simply because a form has a field for it. Reports should avoid exposing individuals through identifying details or combinations of characteristics that could make someone recognisable.</p>
+
+                    <h3>Different monitoring points answer different questions</h3>
+                    <p>In programme monitoring, I have supported baseline, midline, endline and post-distribution monitoring processes. Each modality answers a different question in the programme cycle. A baseline describes conditions at a starting point; a midline can help examine progress while implementation is underway; an endline assesses the situation at the close of a period; and PDM examines relevant aspects after a distribution.</p>
+                    <p>Treating these as interchangeable would weaken interpretation. A result from one point in the cycle should be understood in relation to its purpose, indicator definition, source and timing. Where results are disaggregated by sex, age, disability or location, the report should explain what those comparisons reveal and where small group sizes or data limitations require caution.</p>
+
+                    <h3>Keep an evidence trail that another person can follow</h3>
+                    <p>Maintain a clear record of data cleaning, variable definitions, analytical decisions, exclusions and report versions. This makes it easier to review the work, explain changes and reproduce important results. In statistical analysis, tools such as Stata can support cleaning and analysis, but the credibility of the output still depends on the decisions made by the researcher.</p>
+                    <p>Qualitative analysis also needs a transparent process. Researchers should explain how notes or transcripts were reviewed, how codes or categories were developed and how themes were interpreted. It is important to look for variation and evidence that challenges an emerging explanation, rather than selecting only quotations that support a preferred narrative.</p>
 
                     <div class="insight-box">
                         <strong>Practical takeaway</strong>
