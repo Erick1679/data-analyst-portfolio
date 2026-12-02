@@ -117,3 +117,10 @@ jobs:
           test -s dist/samples/community-feedback-register.csv
           test -s dist/samples/healthcare-leadership-action-register.csv
           test -s dist/samples/healthcare-admin-correspondence-register.csv
+          test -s dist/samples/fieldwork-interview-tracker.csv
+          test -s dist/samples/data-quality-assessment-log.csv
+          test -s dist/samples/indicator-reference-sheet.csv
+          test -s dist/samples/evaluation-matrix.csv
+          test -s dist/samples/household-masterlist-template.csv
+          test -s dist/samples/partner-reporting-review.csv
+          test -s dist/samples/learning-action-tracker.csv
