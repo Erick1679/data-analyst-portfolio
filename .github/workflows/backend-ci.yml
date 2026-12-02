@@ -109,7 +109,7 @@ jobs:
           grep -q "MEAL &amp; Humanitarian Research" dist/index.html
           grep -q "Data Analytics &amp; Information Management" dist/index.html
           grep -q "Executive &amp; Programme Support" dist/index.html
-          grep -q "Healthcare Executive Assistance" dist/index.html
+          grep -q "Nonclinical Healthcare Admin" dist/index.html
           grep -q "August 2023 – June 2024" dist/work-samples.html
           grep -q "925 structured interviews" dist/work-samples.html
           grep -q "capabilities" dist/work-samples.html
