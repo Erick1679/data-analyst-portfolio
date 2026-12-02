@@ -1,0 +1,4 @@
+Action_ID,Meeting_Date,Agenda_Item,Decision_or_Action,Owner,Due_Date,Status,Follow_Up_Date,Confidentiality_Level
+HCA-001,2026-12-02,Operations review,Confirm updated leadership meeting schedule,Office Coordinator,2026-12-04,Open,2026-12-03,Internal
+HCA-002,2026-12-02,Management reporting,Submit department management summary,Department Lead,2026-12-05,In progress,2026-12-04,Internal
+HCA-003,2026-12-02,Partner engagement,Approve nonclinical meeting brief,Managing Director,2026-12-06,Awaiting approval,2026-12-04,Internal
