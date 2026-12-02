@@ -8,9 +8,15 @@ on:
 
   push:
     branches:
+      - main
       - feature/brights-retail-foundation
     paths:
       - "backend/**"
+      - "scripts/build-static-site.sh"
+      - "index.html"
+      - "work-samples.html"
+      - "samples/**"
+      - "sitemap.xml"
       - ".github/workflows/backend-ci.yml"
 
 permissions:
@@ -82,3 +88,32 @@ jobs:
         env:
           DJANGO_DEBUG: "1"
         run: python manage.py test retail auditlog.test_auth_signals auditlog.test_auth_retention brights.test_session_policy brights.test_admin_idle_timeout --noinput --verbosity 1
+
+  static-site-build:
+    name: Static Site Build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate shell script syntax
+        run: bash -n scripts/build-static-site.sh
+
+      - name: Build approved static site
+        run: bash scripts/build-static-site.sh
+
+      - name: Verify all three career specialisations are published
+        run: |
+          grep -q "MEAL &amp; Programme Operations" dist/index.html
+          grep -q "Executive &amp; Virtual Assistance" dist/index.html
+          grep -q "Healthcare Executive Assistance" dist/index.html
+          grep -q 'id="healthcare"' dist/work-samples.html
+          grep -q "work-samples.html" dist/sitemap.xml
+          test -s dist/samples/meal-indicator-tracker.csv
+          test -s dist/samples/executive-action-register.csv
+          test -s dist/samples/executive-inbox-triage.csv
+          test -s dist/samples/community-feedback-register.csv
+          test -s dist/samples/healthcare-leadership-action-register.csv
+          test -s dist/samples/healthcare-admin-correspondence-register.csv
